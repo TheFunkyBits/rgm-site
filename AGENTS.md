@@ -1,6 +1,6 @@
 # Repository Agent Guidance
 
-This guide applies to standalone public site checkouts; no private parent policy is required.
+When working in a selected RGM workspace, read `..\main\AGENTS.md` relative to this repository's root before starting.
 Read [README.md](README.md) before checks and its [Reviewed Publication](README.md#reviewed-publication)
 procedure before source delivery or publication. Links do not load instructions automatically.
 
@@ -69,7 +69,7 @@ separate approvals; verification grants none. Keep release artifact classes and 
 
 Use Python 3.11+ and standalone developer CLIs through local wrappers and target-owned
 `config/style.json`, with absolute `RGM_DEV_ROOT` or `--dev-root`. Checks acquire nothing and need
-no Gradle, private parent, copied engine, or crossrepo import. CI needs a reviewed full public dev
+no Gradle, copied engine, or crossrepo import. CI needs a reviewed full public dev
 revision and separate approval; configuration is not host qualification. Never bundle developer
 checkouts/caches into Pages. Run one-shots synchronously without timeout; keep commands on one line.
 On Windows, never run batch commands in a persistent terminal.

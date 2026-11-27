@@ -7,7 +7,7 @@ Use Python 3.11+ to provision the pinned developer-only formatters, then apply a
 Select the independent public developer checkout with absolute `RGM_DEV_ROOT` or `--dev-root`;
 an existing local sibling `dev` is supported without acquisition. The local wrappers pass target
 policy `config/style.json`, not copied engines or crossrepo imports. Reuse a qualified formatter
-cache. No private parent, Gradle build, publication or app snapshot-tag dependency is added.
+cache. No Gradle build, publication, or app snapshot-tag dependency is added.
 
 ```text
 python -B .github/scripts/style_setup.py
@@ -30,8 +30,8 @@ are external runtime references, never website assets.
 
 Separately approved reviewed fast-forward source commits/pushes may advance canonical `main`
 through `rgm-dev/scripts/git_workspace.py`. Its [generic contract](https://github.com/TheFunkyBits/rgm-dev#git-workspace-delivery)
-uses explicit repository/path selections and source-only Git operations; no private parent is
-required for a standalone site selection. Keep that operation's private controls separate from
+uses explicit repository/path selections and source-only Git operations, including for a standalone
+site checkout. Keep that operation's private controls separate from
 the Pages publisher's records. Source push may trigger style CI but never dispatches Pages,
 uses `RGM_PAGES_TOKEN`, changes readiness markers or authorizes deployment. Do not substitute a
 shell push, force update or manual workflow dispatch for either owning route.
