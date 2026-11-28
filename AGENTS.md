@@ -34,9 +34,9 @@ deletion. Static publication creates no catalog/app snapshot tags or release aut
 ## Editing Worktrees
 
 Ordinary AI source, documentation and configuration edits require an owned registered linked
-worktree and a unique feature branch. Canonical checkouts are read-only except for an explicitly
-authorized serialized integration/delivery owner using this site's existing guarded route.
-Read-only research needs no worktree; site editing needs no Android or runtime bootstrap.
+worktree and a unique feature branch. In an RGM workspace, use selected session worktrees for all
+repository access, including detached worktrees for read-only needs. Do not inspect or run files in
+top-level checkouts. Site editing needs no Android or runtime bootstrap.
 When the caller has granted standing create-only session setup approval, automatically create
 the needed local feature branch and registered worktree within its approved layout without
 asking again. Validate repository/base identity and confined vacant destinations; choose fresh
