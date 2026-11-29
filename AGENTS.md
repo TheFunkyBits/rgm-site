@@ -35,8 +35,8 @@ deletion. Static publication creates no catalog/app snapshot tags or release aut
 
 Ordinary AI source, documentation and configuration edits require an owned registered linked
 worktree and a unique feature branch. In an RGM workspace, use selected session worktrees for all
-repository access, including detached worktrees for read-only needs. Do not inspect or run files in
-top-level checkouts. Site editing needs no Android or runtime bootstrap.
+repository access, including detached worktrees for read-only needs. The shared first-setup command
+documented by `rgm-main` is the only top-level exception. Site editing needs no Android or runtime bootstrap.
 When the caller has granted standing create-only session setup approval, automatically create
 the needed local feature branch and registered worktree within its approved layout without
 asking again. Validate repository/base identity and confined vacant destinations; choose fresh
