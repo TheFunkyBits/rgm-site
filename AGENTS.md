@@ -1,9 +1,9 @@
 # Repository Agent Guidance
 
 In a selected RGM workspace, explicitly read its `../main/AGENTS.md` before work. Standalone site
-work does not require that workspace. Read [README.md](README.md); select the procedure for
+work does not require that workspace. Read [README.md](README.md) and the applicable procedure for
 [source delivery](README.md#source-delivery) or [publication](README.md#reviewed-publication)
-before either operation. Links do not load instructions.
+before either operation.
 
 ## Scope
 
@@ -41,8 +41,8 @@ outcomes distinct.
 
 ## Current Contract Hygiene
 
-Stay within the requested artifacts. Repair directly superseded material and links; preserve
-served/release-bound material, protected refs, concurrent edits and original custody. Use Git
+Repair directly superseded material and links; preserve served/release-bound material,
+protected refs, concurrent edits and original custody. Use Git
 history for retirement. Verification grants no delivery/CI, publication, device mutation, signing,
 capture or destructive cleanup authority.
 
