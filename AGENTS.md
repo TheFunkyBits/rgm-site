@@ -1,8 +1,9 @@
 # Repository Agent Guidance
 
-When working in a selected RGM workspace, read `..\main\AGENTS.md` relative to this repository's root before starting.
-Read [README.md](README.md) before checks and its [Reviewed Publication](README.md#reviewed-publication)
-procedure before source delivery or publication. Links do not load instructions automatically.
+In a selected RGM workspace, explicitly read its `../main/AGENTS.md` before work. Standalone site
+work does not require that workspace. Read [README.md](README.md); select the procedure for
+[source delivery](README.md#source-delivery) or [publication](README.md#reviewed-publication)
+before either operation. Links do not load instructions.
 
 ## Scope
 
@@ -18,65 +19,40 @@ catalog hosting is gone; do not restore schemas, compatibility archives, redirec
 
 ## Publication
 
-Use the owned publisher and separately approved fast-forward developer source-delivery route
-documented in README; no manual main-advance/deployment substitute. Source delivery dispatches
-no Pages job, changes no release/CI pins, and keeps its private controls separate from publisher
-records. Preserve the reviewed clean canonical-main selection, durable push/dispatch intent,
-branch-drift refusals, and the tracked cutover contract. Ambiguous outcomes stop for scripted
-inspection/reconciliation, never replay. Root/privacy availability is observed, not assumed.
-
-No app/static-site publication during coupled implementation. Coordinated policies, owner guidance,
-routes, and required offline checks must agree before readiness activation; publication then needs
-its own approval. A marker, HTTP success, or source tag is neither a passed check nor delivered-content
-identity. Preserve protected refs and independent source/offer custody; tags do not authorize external
-deletion. Static publication creates no catalog/app snapshot tags or release authority for another class.
+Source delivery neither dispatches Pages nor changes release/CI pins. Use the owned, separately
+approved publisher for a reviewed clean canonical-main selection; never substitute manual deployment.
+Do not publish during coupled implementation or treat readiness as approval. Keep durable intent,
+branch drift refusals and observed root/privacy availability; inspect uncertainty, never replay.
+Pages grants no app/listing release authority and creates no catalog or snapshot tags.
 
 ## Editing Worktrees
 
-Ordinary AI source, documentation and configuration edits require an owned registered linked
-worktree and a unique feature branch. In an RGM workspace, use selected session worktrees for all
-repository access, including detached worktrees for read-only needs. The shared bootstrap and tool
-verifier documented by `rgm-main` are the only top-level exception. Site editing needs no Android or runtime bootstrap.
-When the caller has granted standing create-only session setup approval, automatically create
-the needed local feature branch and registered worktree within its approved layout without
-asking again. Validate repository/base identity and confined vacant destinations; choose fresh
-names on collision. This includes necessary local registration metadata, not other Git actions
-or runtime setup. Retain separate cleanup/delivery/publication approvals, private control ownership
-and original custody; worktrees are not a sandbox or permission to overwrite another owner.
+AI edits require an owned, registered linked worktree and a unique feature branch. Validate the
+repository, base and vacant destination; never overwrite another owner. In RGM use only selected
+worktrees and follow its create-only setup rule without re-prompting for covered actions.
+Site editing needs no Android or runtime bootstrap.
 
 ## Verification Timing
 
-Finish all authorized edits across affected repositories before any build/test, including configuration,
-compile-only, filtered, or smoke checks; do not split/relabel work to bypass this. During editing use
-reads, source analysis, editor diagnostics, and normal diff review. Then run the smallest required
-checks, reuse valid unaffected evidence, and finish corrective edits before rerunning invalidated
-checks and dependency gates. Guidance-only work uses content/link/diff review; test-only requests
-with no planned edits may run directly. Required checks are not waived. Disclose an unavoidable
-higher-priority early gate's exact conflict and why read-only/editor diagnostics cannot satisfy it.
-Claim only observed results; keep unrun/failed/waived/passed outcomes distinct.
+Finish all authorized edits before any build/test, including filtered, compile-only, configuration
+or smoke checks. Use the [smallest required offline checks](README.md#offline-checks); guidance-only
+work uses content/link/diff review. Claim only observed results; keep unrun, failed, waived and passed
+outcomes distinct.
 
 ## Current Contract Hygiene
 
-The latest request controls scope. Implementation includes directly necessary code/tests/docs;
-guidance-only or comment-only work authorizes only those artifacts. Ask before expanding scope.
-Remove directly superseded material and repair connected references, not unrelated cleanup hunts.
-Preserve useful facts, current consumers, concurrent edits, served/release-bound material, protected
-Git objects/refs, and original custody. Use Git history, not tombstones/archives/preservation receipts.
-Git/CI changes, publication, device mutation, signing, capture, and destructive cleanup need their
-separate approvals; verification grants none. Keep release artifact classes and listing inputs separate.
+Stay within the requested artifacts. Repair directly superseded material and links; preserve
+served/release-bound material, protected refs, concurrent edits and original custody. Use Git
+history for retirement. Verification grants no delivery/CI, publication, device mutation, signing,
+capture or destructive cleanup authority.
 
 ## Static Pages Contract
 
-Use Python 3.11+ and standalone developer CLIs through local wrappers and target-owned
-`config/style.json`, with absolute `RGM_DEV_ROOT` or `--dev-root`. Checks acquire nothing and need
-no Gradle, copied engine, or crossrepo import. CI needs a reviewed full public dev
-revision and separate approval; configuration is not host qualification. Never bundle developer
-checkouts/caches into Pages. Run one-shots synchronously without timeout; keep commands on one line.
-On Windows, never run batch commands in a persistent terminal.
-
-Follow local Git configuration and file exceptions; use `git ls-files --eol`, `git check-attr`, and
-`git diff --check`. Keep one authoring newline; no manual EOL conversions, raw-byte gates, staging
-as verification, or reformatting protected originals.
+Use [the local wrappers and exclusions](README.md#source-formatting) with Python 3.11+.
+Checks acquire nothing and need no Gradle. CI requires a reviewed full public dev revision and
+approval; configured jobs do not prove host qualification. Never bundle developer checkouts/caches
+into Pages. Run one-shots synchronously without timeout, never batch commands in persistent Windows
+terminals. Inspect diffs and attributes, not manual conversions, raw-byte gates or staging as verification.
 
 ## Machine-Local And Private Material
 

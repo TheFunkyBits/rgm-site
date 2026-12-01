@@ -1,30 +1,16 @@
 # RGM site deployment
 
-## Source Formatting
-
-Use Python 3.11+ to provision the pinned developer-only formatters, then apply and check authored text:
-
-Select the independent public developer checkout with absolute `RGM_DEV_ROOT` or `--dev-root`;
-an existing local sibling `dev` is supported without acquisition. The local wrappers pass target
-policy `config/style.json`, not copied engines or crossrepo imports. Reuse a qualified formatter
-cache. No Gradle build, publication, or app snapshot-tag dependency is added.
-
-```text
-python -B .github/scripts/style_setup.py
-python -B .github/scripts/style.py apply
-python -B .github/scripts/style.py check
-```
-
-These source-only commands do not stage or deploy Pages. Hosted callers select reviewed public dev
-through `RGM_DEV_REVISION`; Windows/Linux qualification is deliberately unrun. Exactly one final logical newline is enforced while
-preserving meaningful whitespace, encoding and existing LF/CRLF. The contractually empty `.nojekyll`
-marker, original/retained material and generated outputs remain excluded. Inspect an unresolved
-transaction before replay; never delete its journal to force a run. Check never installs tools.
-
 The target deployment at `https://thefunkybits.github.io/rgm-site/` contains app intro, the existing
 privacy page and explicit minimal local resources. The app packages catalog/Resolve/Profile JSON;
 GOG images, automatically loaded Google-hosted video thumbnails and user-initiated YouTube playback
 are external runtime references, never website assets.
+
+| To do this | Start here |
+| --- | --- |
+| Edit or review site source | [Repository agent guide](AGENTS.md), then [offline checks](#offline-checks) |
+| Deliver approved source without publishing Pages | [Source Delivery](#source-delivery) |
+| Publish or reconcile the reviewed Pages commit | [Reviewed Publication](#reviewed-publication) |
+| Format source | [Source Formatting](#source-formatting) |
 
 ## Source Delivery
 
@@ -47,10 +33,11 @@ provides separately authorized `begin`/`reconcile` and read-only `inspect`, with
 before push/dispatch and observation of root/privacy. It needs only this standalone checkout;
 operator code under `.github` is never served. No new catalog release versions or ordinary tags exist.
 
-Local assembly publishes only to an unused canonical sibling destination outside the checkout.
-The final move cannot replace even an empty directory created concurrently: Windows uses native
-no-replace rename and Linux uses `renameat2(RENAME_NOREPLACE)`. Unsupported primitives fail closed.
-Staging success is not publication authorization or delivered-content evidence.
+Local assembly uses the same CLI on either host and publishes only to an unused canonical sibling
+outside the checkout. Windows requires native no-replace rename; Linux requires filesystem support
+for `renameat2(RENAME_NOREPLACE)`. If that operation is unavailable, or even an empty destination
+appears concurrently, refuse rather than replacing it. Staging is not publication authorization
+or delivered-content evidence.
 
 All operations take absolute `--site-root`, `--git` and the full `--site-commit`. Begin additionally
 selects `--site-base` and requires separately approved `--confirm-site=site-<commit>`; reconcile
@@ -65,9 +52,29 @@ URLs or versions. Independently required original source/offer custody and exact
 deletion approval remain separate from site deployment. Neither readiness, tags nor successful
 HTTP responses attest bytes or authorize replay/deletion.
 
-Offline checks: `python -B -m unittest discover -s .github/tests`.
+## Offline checks
+
+For static-site code, run `python -B -m unittest discover -s .github/tests` from this checkout.
+Use the selected Python 3.11+ executable (`python3` if that is its installed name).
 
 For editing tasks, run those checks only after all authorized edits across affected repositories
 are complete. Guidance-only changes use content/diff review without application builds/tests;
 see [AGENTS.md](AGENTS.md#verification-timing). Public Windows/Linux offline CI coverage remains
 a separately reviewed/pinned rollout; an Ubuntu Pages deployment job is not cross-host test evidence.
+
+## Source Formatting
+
+Use Python 3.11+. The local wrappers use target-owned `config/style.json` and the independent
+public developer checkout. Select it with absolute `RGM_DEV_ROOT` or `--dev-root`, or use an
+existing local sibling `dev`. The [dev style contract](https://github.com/TheFunkyBits/rgm-dev#style-and-eof)
+owns cache, EOF and transaction behavior; setup is explicit and check does not install tools.
+
+```text
+python -B .github/scripts/style_setup.py
+python -B .github/scripts/style.py apply
+python -B .github/scripts/style.py check
+```
+
+`.nojekyll` must remain empty. Original/retained material and generated output stay excluded.
+Hosted style needs a reviewed `RGM_DEV_REVISION`; configured jobs do not qualify Windows/Linux.
+Formatting neither uses Gradle nor stages or deploys Pages.
