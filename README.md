@@ -18,8 +18,8 @@ Separately approved reviewed fast-forward source commits/pushes may advance cano
 through `rgm-dev/scripts/git_workspace.py`. Its [generic contract](https://github.com/TheFunkyBits/rgm-dev#git-workspace-delivery)
 uses explicit repository/path selections and source-only Git operations, including for a standalone
 site checkout. Keep that operation's private controls separate from
-the Pages publisher's records. Source push may trigger style CI but never dispatches Pages,
-uses `RGM_PAGES_TOKEN`, changes readiness markers or authorizes deployment. Do not substitute a
+the Pages publisher's records. Source push triggers no CI and never dispatches Pages, uses
+`RGM_PAGES_TOKEN`, changes readiness markers or authorizes deployment. Do not substitute a
 shell push, force update or manual workflow dispatch for either owning route.
 
 ## Reviewed Publication
@@ -57,10 +57,9 @@ HTTP responses attest bytes or authorize replay/deletion.
 For static-site code, run `python -B -m unittest discover -s .github/tests` from this checkout.
 Use the selected Python 3.11+ executable (`python3` if that is its installed name).
 
-For editing tasks, run those checks only after all authorized edits across affected repositories
-are complete. Guidance-only changes use content/diff review without application builds/tests;
-see [AGENTS.md](AGENTS.md#verification-timing). Public Windows/Linux offline CI coverage remains
-a separately reviewed/pinned rollout; an Ubuntu Pages deployment job is not cross-host test evidence.
+Run these checks only immediately before an authorized push. During development use read-only
+content/diff review; see [verification timing](AGENTS.md#verification-timing). Pages is deployed
+only by explicit dispatch and is not cross-host test evidence.
 
 ## Source Formatting
 
@@ -76,5 +75,5 @@ python -B .github/scripts/style.py check
 ```
 
 `.nojekyll` must remain empty. Original/retained material and generated output stay excluded.
-Hosted style needs a reviewed `RGM_DEV_REVISION`; configured jobs do not qualify Windows/Linux.
-Formatting neither uses Gradle nor stages or deploys Pages.
+Run formatting and style checks only immediately before an authorized push. Formatting neither
+uses Gradle nor stages or deploys Pages.

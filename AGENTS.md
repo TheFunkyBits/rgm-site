@@ -19,7 +19,7 @@ catalog hosting is gone; do not restore schemas, compatibility archives, redirec
 
 ## Publication
 
-Source delivery neither dispatches Pages nor changes release/CI pins. Use the owned, separately
+Source delivery neither dispatches Pages nor changes release pins. Use the owned, separately
 approved publisher for a reviewed clean canonical-main selection; never substitute manual deployment.
 Do not publish during coupled implementation or treat readiness as approval. Keep durable intent,
 branch drift refusals and observed root/privacy availability; inspect uncertainty, never replay.
@@ -34,10 +34,10 @@ Site editing needs no Android or runtime bootstrap.
 
 ## Verification Timing
 
-Finish all authorized edits before any build/test, including filtered, compile-only, configuration
-or smoke checks. Use the [smallest required offline checks](README.md#offline-checks); guidance-only
-work uses content/link/diff review. Claim only observed results; keep unrun, failed, waived and passed
-outcomes distinct.
+Run the [smallest required offline checks](README.md#offline-checks), tests and formatting only
+immediately before an authorized push. Follow the [shared timing rule](../main/AGENTS.md#verification-timing)
+in RGM; standalone site has the same timing. During development use read-only content/link/diff review.
+Claim only observed results; keep unrun, failed, blocked and passed outcomes distinct.
 
 ## Current Contract Hygiene
 
@@ -49,8 +49,7 @@ capture or destructive cleanup authority.
 ## Static Pages Contract
 
 Use [the local wrappers and exclusions](README.md#source-formatting) with Python 3.11+.
-Checks acquire nothing and need no Gradle. CI requires a reviewed full public dev revision and
-approval; configured jobs do not prove host qualification. Never bundle developer checkouts/caches
+Checks acquire nothing and need no Gradle. Never bundle developer checkouts/caches
 into Pages. Run one-shots synchronously without timeout, never batch commands in persistent Windows
 terminals. Inspect diffs and attributes, not manual conversions, raw-byte gates or staging as verification.
 
