@@ -1,9 +1,7 @@
 # Repository Agent Guidance
 
-In a selected RGM workspace, explicitly read its `../main/AGENTS.md` before work. Standalone site
-work does not require that workspace. Read [README.md](README.md) and the applicable procedure for
-[source delivery](README.md#source-delivery) or [publication](README.md#reviewed-publication)
-before either operation.
+In RGM follow the [shared reading rule](../main/AGENTS.md#shared-workspace-policy).
+Standalone site work needs no Main checkout. Choose the [local procedure](README.md) for the task.
 
 ## Scope
 
@@ -19,25 +17,23 @@ catalog hosting is gone; do not restore schemas, compatibility archives, redirec
 
 ## Publication
 
-Source delivery neither dispatches Pages nor changes release pins. Use the owned, separately
-approved publisher for a reviewed clean canonical-main selection; never substitute manual deployment.
-Do not publish during coupled implementation or treat readiness as approval. Keep durable intent,
-branch drift refusals and observed root/privacy availability; inspect uncertainty, never replay.
-Pages grants no app/listing release authority and creates no catalog or snapshot tags.
+[Source delivery](README.md#source-delivery) does not dispatch Pages. Use the
+[owned publisher](README.md#reviewed-publication) only for a covered Pages action and
+reviewed clean canonical-main selection. No manual deployment or publication during
+coupled implementation. Readiness is not approval. Preserve durable intent, drift checks
+and observed root/privacy availability. Inspect uncertainty, never replay. No app,
+listing or tag authority follows.
 
 ## Editing Worktrees
 
-AI edits require an owned, registered linked worktree and a unique feature branch. Validate the
-repository, base and vacant destination; never overwrite another owner. In RGM use only selected
-worktrees and follow its create-only setup rule without re-prompting for covered actions.
-Site editing needs no Android or runtime bootstrap.
+Edit in an owned, registered linked worktree on a unique feature branch. Verify repository,
+base and vacancy. Use [selected worktrees](../main/AGENTS.md#editing-worktrees) in RGM.
+No Android or runtime setup is needed.
 
 ## Verification Timing
 
-Run the [smallest required offline checks](README.md#offline-checks), tests and formatting only
-immediately before an authorized push. Follow the [shared timing rule](../main/AGENTS.md#verification-timing)
-in RGM; standalone site has the same timing. During development use read-only content/link/diff review.
-Claim only observed results; keep unrun, failed, blocked and passed outcomes distinct.
+Run [offline checks](README.md#offline-checks) without a push. Format only authorized edits
+and verify final inputs before delivery. Distinguish unrun, failed, blocked and passed results.
 
 ## Current Contract Hygiene
 
